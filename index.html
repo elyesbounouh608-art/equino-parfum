@@ -2,54 +2,157 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ÉQUINO PARFUM</title>
-  <style>
-    body {
-      margin: 0;
-      background: #f8f5ef;
-      color: #24211e;
-      font-family: Georgia, serif;
-      text-align: center;
-    }
-    header {
-      padding: 25px;
-      letter-spacing: 5px;
-      border-bottom: 1px solid #d6c6a5;
-    }
-    main {
-      padding: 100px 20px;
-    }
-    h1 {
-      font-size: 48px;
-      letter-spacing: 7px;
-      color: #b4975a;
-    }
-    h2 {
-      font-size: 25px;
-      font-weight: normal;
-    }
-    p {
-      line-height: 1.8;
-    }
-    footer {
-      padding: 25px;
-      color: #8d7955;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉQUINO PARFUM | Une signature unique</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#111;
+ color:#f8f3e9;
+ font-family:Georgia,serif;
+}
+header{
+ padding:25px 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #aa905b;
+}
+.logo{letter-spacing:5px;color:#d4b77a;font-size:23px}
+nav a{
+ color:#eee;
+ text-decoration:none;
+ margin-left:22px;
+ font-size:14px;
+}
+.hero{
+ min-height:570px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:50px 20px;
+ background:linear-gradient(135deg,#171717,#29231b,#111);
+}
+.hero small{letter-spacing:5px;color:#d4b77a}
+h1{
+ font-size:clamp(48px,10vw,90px);
+ letter-spacing:12px;
+ color:#d4b77a;
+ margin:25px 0;
+}
+.hero p{font-size:19px;color:#ddd}
+.button{
+ display:inline-block;
+ margin-top:25px;
+ padding:15px 30px;
+ border:1px solid #d4b77a;
+ color:#d4b77a;
+ text-decoration:none;
+ letter-spacing:2px;
+}
+section{
+ padding:85px 20px;
+ text-align:center;
+}
+h2{
+ color:#d4b77a;
+ font-size:34px;
+ letter-spacing:3px;
+}
+.description{
+ max-width:650px;
+ margin:20px auto;
+ line-height:1.9;
+ color:#ccc;
+}
+.perfume{
+ background:#f4efe5;
+ color:#24211e;
+}
+.perfume h2{color:#a88b53}
+.perfume p{color:#514b43}
+.number{
+ font-size:65px;
+ color:#b4975a;
+ margin:25px;
+}
+.story{background:#191919}
+.contact{background:#24211d}
+footer{
+ text-align:center;
+ padding:25px;
+ border-top:1px solid #8e774d;
+ color:#c6ad7c;
+ font-size:13px;
+}
+@media(max-width:600px){
+ header{flex-direction:column;gap:18px}
+ nav a{margin:0 7px;font-size:12px}
+ section{padding:60px 18px}
+}
+</style>
 </head>
 <body>
-  <header>ÉQUINO PARFUM</header>
-  <main>
-    <h1>ÉQUINO</h1>
-    <h2>Plus qu'un parfum, une signature.</h2>
-    <p>Découvrez notre univers.</p>
-    <h2>ÉQUINO N°01</h2>
-    <p>PRINTEMPS ÉTERNEL</p>
-    <p>Une fragrance fraîche, florale et légèrement boisée.</p>
-    <p>Une nouvelle signature se prépare...</p>
-  </main>
-  <footer>ÉQUINO PARFUM · 2026</footer>
+
+<header>
+<div class="logo">ÉQUINO</div>
+<nav>
+<a href="#accueil">ACCUEIL</a>
+<a href="#parfum">LE PARFUM</a>
+<a href="#histoire">NOTRE HISTOIRE</a>
+<a href="#contact">CONTACT</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="accueil">
+<small>BIENVENUE DANS NOTRE UNIVERS</small>
+<h1>ÉQUINO</h1>
+<p>Plus qu'un parfum, une signature.</p>
+<a class="button" href="#parfum">DÉCOUVRIR</a>
+</div>
+
+<section class="perfume" id="parfum">
+<p>LA PREMIÈRE FRAGRANCE</p>
+<h2>PRINTEMPS ÉTERNEL</h2>
+<div class="number">N°01</div>
+<p class="description">
+Une création imaginée autour d'un équilibre frais,
+floral et légèrement boisé.
+Une signature olfactive pensée pour toutes les saisons.
+</p>
+<p><strong>ÉQUINO N°01</strong></p>
+<p>Un parfum en préparation.</p>
+</section>
+
+<section class="story" id="histoire">
+<h2>NOTRE HISTOIRE</h2>
+<p class="description">
+ÉQUINO PARFUM est un projet né d'une envie :
+imaginer une marque de parfumerie élégante,
+moderne et accessible.
+Chaque fragrance aura son identité,
+son caractère et son numéro.
+</p>
+</section>
+
+<section class="contact" id="contact">
+<h2>RESTONS EN CONTACT</h2>
+<p class="description">
+Une nouvelle aventure parfumée se prépare.
+Suivez l'évolution de ÉQUINO PARFUM.
+</p>
+</section>
+</main>
+
+<footer>
+ÉQUINO PARFUM · 2026<br>
+Plus qu'un parfum, une signature.
+</footer>
+
 </body>
 </html>
